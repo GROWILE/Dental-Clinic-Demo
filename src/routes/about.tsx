@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
-import about from "@/assets/about.png.asset.json";
-import team from "@/assets/g4.png.asset.json";
 import { CtaBand, PageHero } from "@/components/site/Sections";
+
+const aboutImage = "/about-treatment.jpg";
 
 const STATS = [["15+", "Years of care"], ["10k+", "Happy patients"], ["6", "Specialists"], ["4.9", "Google rating"]];
 
@@ -22,7 +22,7 @@ function About() {
     <>
       <PageHero eyebrow="About Us" title="Your trusted" accent="dental family" text="Since 2010, Dentora has been helping Chennai smile with honest advice, gentle hands and modern technology." />
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2">
-        <img src={about.url} alt="Dentist treating a patient" width={1536} height={1024} className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-soft" />
+        <img src={aboutImage} alt="Dentist examining a patient's teeth" width={736} height={491} className="aspect-[4/3] w-full rounded-[10%] object-cover" />
         <div>
           <h2 className="text-4xl font-semibold">Our story</h2>
           <p className="mt-5 text-muted-foreground">Dentora began with one chair and a simple promise: treat every patient like family. Today our team of specialists offers complete dental care, from preventive check-ups to implants and smile design.</p>
@@ -37,12 +37,11 @@ function About() {
           </div>
         ))}
       </section>
-      <section className="mx-auto mt-20 grid max-w-6xl items-center gap-12 px-5 md:grid-cols-2">
-        <div className="md:order-2"><img src={team.url} alt="The Dentora dental team" width={1312} height={1199} loading="lazy" className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-soft" /></div>
+      <section className="mx-auto mt-20 max-w-3xl px-5 text-center">
         <div>
           <h2 className="text-4xl font-semibold">Our mission</h2>
           <p className="mt-5 text-muted-foreground">To make quality dental care comfortable, affordable and stress-free, so every patient leaves with a healthier, more confident smile.</p>
-          <ul className="mt-6 space-y-3 text-foreground/85">
+          <ul className="mx-auto mt-6 max-w-lg space-y-3 text-left text-foreground/85">
             {["Sterilisation to international standards", "Digital X-rays with minimal radiation", "Pain-free, patient-first approach"].map((t) => <li key={t} className="flex gap-3"><span className="mt-2 size-2 shrink-0 rounded-full bg-primary" />{t}</li>)}
           </ul>
         </div>

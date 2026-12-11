@@ -1,21 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { X } from "lucide-react";
-import g1 from "@/assets/g1.png.asset.json";
-import g2 from "@/assets/g2.png.asset.json";
-import g3 from "@/assets/g3.png.asset.json";
-import g4 from "@/assets/g4.png.asset.json";
-import about from "@/assets/about.png.asset.json";
-import hero from "@/assets/hero.png.asset.json";
 import { CtaBand, PageHero } from "@/components/site/Sections";
 
 const PHOTOS = [
-  { src: g1.url, alt: "Clinic reception area", w: 1536, h: 1024 },
-  { src: g2.url, alt: "Modern treatment room", w: 1312, h: 1199 },
-  { src: g3.url, alt: "Bright smile after whitening", w: 1312, h: 1199 },
-  { src: about.url, alt: "Dentist with a patient", w: 1536, h: 1024 },
-  { src: g4.url, alt: "Our dental team", w: 1312, h: 1199 },
-  { src: hero.url, alt: "Healthy tooth illustration", w: 1254, h: 1254 },
+  { src: "/gallery-reception.jpg", alt: "Dental clinic reception", w: 736, h: 1104 },
+  { src: "/gallery-waiting-room.jpg", alt: "Dental clinic waiting room", w: 736, h: 981 },
+  { src: "/gallery-treatment-room.jpg", alt: "Modern dental treatment room", w: 736, h: 981 },
+  { src: "/gallery-clinic.jpg", alt: "Contemporary dental clinic", w: 736, h: 981 },
+  { src: "/gallery-operatory.jpg", alt: "Dental operatory", w: 736, h: 981 },
 ];
 
 export const Route = createFileRoute("/gallery")({
@@ -43,8 +36,8 @@ function Gallery() {
       <PageHero eyebrow="Gallery" title="A look" accent="inside" text="Calm spaces, modern equipment and the smiles that make our day." />
       <section className="mx-auto grid max-w-6xl gap-5 px-5 sm:grid-cols-2 lg:grid-cols-3">
         {PHOTOS.map((p, i) => (
-          <button key={p.alt} onClick={() => setOpen(i)} className="group overflow-hidden rounded-3xl shadow-soft" aria-label={`View ${p.alt}`}>
-            <img src={p.src} alt={p.alt} width={p.w} height={p.h} loading="lazy" className="aspect-[4/3] w-full object-cover transition duration-500 group-hover:scale-105" />
+          <button key={p.alt} onClick={() => setOpen(i)} className="group overflow-hidden rounded-[10%] shadow-soft" aria-label={`View ${p.alt}`}>
+            <img src={p.src} alt={p.alt} width={p.w} height={p.h} loading="lazy" className="aspect-[4/3] w-full rounded-[10%] object-contain transition duration-500 group-hover:scale-105" />
           </button>
         ))}
       </section>

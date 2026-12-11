@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, Award, MonitorSmartphone, ShieldCheck, Smile } from "lucide-react";
-import hero from "@/assets/hero.png.asset.json";
-import about from "@/assets/about.png.asset.json";
 import { CtaBand, Eyebrow, ReviewGrid, ServiceGrid } from "@/components/site/Sections";
+
+const aboutImage = "/about-treatment.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -22,7 +22,6 @@ function Index() {
   return (
     <>
       <section className="relative overflow-hidden">
-        <div className="absolute -right-40 -top-20 size-[38rem] rounded-full bg-secondary/80 blur-3xl" aria-hidden />
         <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 md:grid-cols-2 md:py-20">
           <div>
             <span className="inline-block rounded-full bg-secondary px-4 py-1.5 text-xs font-semibold text-primary">Modern Dental Care</span>
@@ -38,8 +37,7 @@ function Index() {
             </div>
           </div>
           <div className="relative">
-            <p className="absolute left-0 top-4 z-10 -rotate-12 font-heading text-2xl italic text-primary">Smile with confidence</p>
-            <img src={hero.url} alt="Glossy white tooth illustration with a soft glow" width={1254} height={1254} fetchPriority="high" className="mx-auto w-full max-w-md rounded-[3rem]" />
+            <img src="/dental_cutout.png" alt="Dental tools and a glossy tooth" width={767} height={784} fetchPriority="high" className="mx-auto w-full max-w-lg object-contain" />
           </div>
         </div>
       </section>
@@ -53,7 +51,7 @@ function Index() {
 
       <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-[1.1fr_1fr]">
         <div className="relative">
-          <img src={about.url} alt="Dentist examining a smiling patient" width={1536} height={1024} loading="lazy" className="aspect-[4/3] w-full rounded-[2rem] object-cover shadow-soft" />
+          <img src={aboutImage} alt="Dentist examining a smiling patient" width={736} height={491} loading="lazy" className="aspect-[4/3] w-full rounded-[10%] object-cover" />
           <div className="absolute -bottom-6 left-6 flex items-center gap-3 rounded-2xl bg-card px-5 py-4 shadow-soft">
             <ShieldCheck className="size-8 text-primary" />
             <p className="text-sm"><b>Safe & Trusted</b><br /><span className="text-muted-foreground">Since 2010</span></p>

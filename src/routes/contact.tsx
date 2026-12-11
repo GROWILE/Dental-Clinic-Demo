@@ -50,7 +50,8 @@ function Contact() {
               <div className="min-w-0 text-sm"><p className="font-semibold">{t}</p><div className="mt-0.5 break-words text-muted-foreground">{v}</div></div>
             </div>
           ))}
-          <iframe title="Clinic location map" loading="lazy" className="h-64 w-full rounded-3xl border border-border" src="https://www.google.com/maps?q=T.+Nagar,+Chennai&output=embed" />
+          <iframe title="Clinic location map" loading="lazy" className="h-64 w-full rounded-3xl border border-border" src="https://www.google.com/maps?q=3%2F1713%2C+New+Guruvayurappan+nagar%2C+Vavipalayam%2C+Tirupur&output=embed" />
+          <a href="https://maps.app.goo.gl/JiZfsDBVfSydEyX49" target="_blank" rel="noreferrer" className="inline-flex text-sm font-semibold text-primary underline-offset-4 hover:underline">Open location in Google Maps</a>
         </div>
         <form onSubmit={submit} noValidate className="rounded-[2rem] border border-border bg-card p-7 shadow-soft md:p-10">
           <h2 className="text-3xl font-semibold">Request an appointment</h2>

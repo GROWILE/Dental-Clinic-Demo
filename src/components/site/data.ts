@@ -1,10 +1,10 @@
 export const CLINIC = {
   name: "Dentora",
   tagline: "Smile Brighter. Live Healthier.",
-  phone: "+91 98765 43210",
-  phoneRaw: "919876543210",
+  phone: "8754021440",
+  phoneRaw: "918754021440",
   email: "hello@dentoraclinic.in",
-  address: "12, Anna Salai, T. Nagar, Chennai 600017",
+  address: "3/1713, New Guruvayurappan nagar, Vavipalayam, Tirupur",
   hours: [
     { day: "Mon – Sat", time: "9:00 AM – 8:00 PM" },
     { day: "Sunday", time: "10:00 AM – 1:00 PM" },

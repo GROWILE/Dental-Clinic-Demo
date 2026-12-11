@@ -98,7 +98,7 @@
   --input: oklch(0.9 0.02 150);
   --ring: oklch(0.38 0.06 175);
   --star: oklch(0.8 0.15 80);
-  --shadow-soft: 0 20px 50px -25px color-mix(in oklab, var(--primary) 35%, transparent);
+  --shadow-soft: none;
 }
 
 @layer base {
@@ -115,4 +115,13 @@
     font-family: var(--font-heading);
     letter-spacing: -0.02em;
   }
+}
+
+/* Keep the clinic UI flat: no gradients, blur effects, or drop shadows. */
+*, *::before, *::after {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  background-image: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
 }

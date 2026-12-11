@@ -25,7 +25,7 @@ export function Logo() {
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/85 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-border/60 bg-background">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-4">
         <Logo />
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Main">
@@ -80,7 +80,7 @@ export function SiteFooter() {
           <p><a href={`mailto:${CLINIC.email}`} className="hover:text-primary">{CLINIC.email}</a></p>
         </div>
       </div>
-      <p className="border-t border-border py-5 text-center text-xs text-muted-foreground">© 2026 {CLINIC.name} Dental Clinic. All rights reserved.</p>
+      <p className="border-t border-border py-5 text-center text-xs text-muted-foreground">© 2026 {CLINIC.name} Dental Clinic. All rights reserved. Design &amp; Developed by <a href="https://growile.com/" target="_blank" rel="noreferrer" className="font-semibold text-primary underline-offset-4 hover:underline">Growile</a>.</p>
     </footer>
   );
 }

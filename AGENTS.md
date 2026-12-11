@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Site structure
+- Shared clinic content (name, contact, services, reviews) lives in src/components/site/data.ts so every page stays consistent.
+- Header/footer render in __root.tsx around <Outlet />; each page is its own route file.
+- Appointment form hands off to WhatsApp (no backend) so requests reach the clinic directly.
